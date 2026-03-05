@@ -1,0 +1,12 @@
+{
+	"nodes":[
+		{"id":"3a30925bf7cdc04c","type":"file","file":"ML Theory/Итоговая заметка 1.md","x":-300,"y":-1120,"width":400,"height":400},
+		{"id":"d824addfb490b9bd","type":"text","text":"Привет!\nВот план по обучению\n\nЯ разбил его на этапы\n\nПосле прохождения каждого этапа, приходи сюда и пиши итоговую заметку. В ней опиши чему ты научилась и что понравилось\n\nПриходи ко мне после прохождения каждого этапа","x":-880,"y":-1110,"width":250,"height":380,"color":"5"},
+		{"id":"57275222f6e50067","type":"file","file":"ML Theory/ML.base","x":-1720,"y":-1100,"width":400,"height":380},
+		{"id":"b98c4797d2d97b23","type":"file","file":"ML Theory/ML.base","x":-1147,"y":-580,"width":785,"height":440}
+	],
+	"edges":[
+		{"id":"b016cb5b02eb1912","fromNode":"d824addfb490b9bd","fromSide":"bottom","toNode":"b98c4797d2d97b23","toSide":"top"},
+		{"id":"79460f65b0522ffe","fromNode":"d824addfb490b9bd","fromSide":"right","toNode":"3a30925bf7cdc04c","toSide":"left"}
+	]
+}

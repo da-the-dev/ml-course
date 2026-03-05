@@ -1,0 +1,58 @@
+formulas:
+  время выполнения: max((note["дата выполнения"] - note["дата начала"]).days.floor(), 1)
+properties:
+  note.дата выполнения:
+    displayName: выполнено
+  note.дата начала:
+    displayName: начато
+  formula.время выполнения:
+    displayName: затрачено
+views:
+  - type: table
+    name: Нераспределенное
+    filters:
+      and:
+        - file.inFolder("ML Theory/Classic")
+        - file.ext != "base"
+        - этап.isEmpty()
+    order:
+      - file.name
+      - tags
+      - выполнено
+      - дней
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: days
+        direction: ASC
+      - property: tags
+        direction: ASC
+    columnSize:
+      note.tags: 238
+  - type: table
+    name: Этапы
+    filters:
+      and:
+        - "!этап.isEmpty()"
+        - '!file.tags.contains("итоговая_заметка")'
+    groupBy:
+      property: этап
+      direction: ASC
+    order:
+      - file.name
+      - дней
+      - выполнено
+      - дата начала
+      - дата выполнения
+      - formula.время выполнения
+    sort:
+      - property: порядок
+        direction: ASC
+    markers: number
+    indentProperties: true
+    separator: ""
+    cardSize: 220
+    columnSize:
+      file.name: 246
+      note.дата выполнения: 122
+      formula.время выполнения: 155
